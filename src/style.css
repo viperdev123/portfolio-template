@@ -83,3 +83,9 @@ input.n { width: 90px; padding: 4px 6px; border: 1px solid var(--line); border-r
 }
 .undo { display: flex; gap: 6px; margin-bottom: 10px; }
 [data-testid=preview] .strip li { cursor: pointer; }
+
+/* ---------- Portfolio Book ---------- */
+.book-stage { overflow: auto; align-items: stretch; }
+.book-wrap { width: 100%; max-width: 1000px; margin: 0 auto; }
+.book-stage .q-tools { justify-content: center; background: none; border: 0; }
+.book-wrap { filter: drop-shadow(0 10px 24px rgba(0,16,67,.35)); }
